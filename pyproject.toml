@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pose6d"
+version = "0.1.0"
+description = "Symmetry-aware 6D object pose estimation and multi-view fusion with uncertainty"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "opencv-python-headless>=4.8"]
+
+[project.optional-dependencies]
+torch = ["torch>=2.2", "torchvision>=0.17"]
+dev = ["pytest"]
+
+[project.scripts]
+pose6d = "pose6d.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pose6d*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
