@@ -72,7 +72,7 @@ With nearly parallel rays, depth and scale are difficult to distinguish. The sti
 python benchmarks/spread.py --draws 64 0 5 15 30 60 90 180
 ```
 
-![Depth error by angle](docs/results.svg)
+![Depth error](docs/results.svg)
 
 *Figure 2. Ten views per window, 64 independent simulated windows per span.* Panel (a) shows median absolute translation error along the final viewing ray. Panel (b) divides each still-camera median by the corresponding baseline. Bars are paired 95% bootstrap intervals from 500 resamples. The two series in (b) are displaced horizontally by ±1.15° for legibility. The dashed line marks equal error.
 
